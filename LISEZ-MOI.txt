@@ -1,0 +1,18 @@
+TAROT-SCORE-
+
+Contenu :
+- index.html : application
+- manifest.webmanifest : paramètres d'installation PWA
+- sw.js : fonctionnement hors ligne après première visite
+- icon.svg : icône
+
+Pour tester : ouvrez index.html dans un navigateur récent.
+Pour publier : téléversez le contenu de ce dossier à la racine du dépôt GitHub Pages associé au projet Tarot-score-.
+
+Règles de pointage :
+- 4 ou 5 joueurs.
+- 1 à n-1 gagnants sélectionnables à chaque manche.
+- Le premier gagnant coché est le preneur.
+- Si plusieurs gagnants : le preneur reçoit le pourcentage réglé au début de la partie; les autres gagnants se partagent le reste également.
+- Les perdants se partagent également le pointage négatif.
+- Le total de chaque manche est corrigé pour rester exactement à zéro malgré les arrondis informatiques.
